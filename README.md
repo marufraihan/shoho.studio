@@ -19,13 +19,13 @@ Website for Shoho Studio (coworking space, Niketon, Dhaka), migrated from Wix (N
 | Blog | `/blog` (old `/post/...` links redirect) |
 
 ## Editing content
-Open `https://www.shoho.studio/studio` (until the domain moves: `https://shoho-studio.pages.dev/studio`), log in, edit, press **Publish**.
+Open `https://www.shoho.studio/studio` (until the domain moves: `https://shoho-studio-5il.pages.dev/studio`), log in, edit, press **Publish**.
 A webhook tells Cloudflare Pages to rebuild; changes are live in about 1–2 minutes.
 
 The booking form itself is edited in JotForm (form 222924170666054); the CMS only holds its link.
 
 ## Hosting
-- Cloudflare Pages project `shoho-studio` (account plus.maruf@gmail.com), connected to this repo, branch `main`.
+- Cloudflare Pages project `shoho-studio` (https://shoho-studio-5il.pages.dev, account plus.maruf@gmail.com), connected to this repo, branch `main`.
 - Build command `bash build.sh`, output directory `web/dist`.
 - Sanity project `0fsny37k` (“Shoho Studio”), dataset `production`.
 - Domain `shoho.studio` is registered at Squarespace Domains (ex-Google Domains); nameservers still point to Wix until the move.
