@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro'
+import {toHTML} from '@portabletext/to-html'
+import {getData, img} from '../../lib/sanity.js'
+
+export async function getStaticPaths() {
+  const {posts} = await getData()
+  return posts.map((post) => ({params: {slug: post.slug.current}, props: {post}}))
+}
+const {post} = Astro.props
+const esc = (s = '') => s.replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c])
+const html = toHTML(post.body || [], {
+  components: {
+    types: {
+      image: ({value}) => `<figure><img src="${img(value, 1400)}" alt="${esc(value.caption)}" loading="lazy">${value.caption ? `<figcaption>${esc(value.caption)}</figcaption>` : ''}</figure>`,
+    },
+  },
+})
+const fmt = (d) => new Date(d).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'})
+---
+<Base current="/blog" title={post.title} description={post.excerpt} ogImage={img(post.cover, 1200, 630)}>
+  <article class="post prose">
+    <p class="meta"><a href="/blog">← All posts</a></p>
+    <h1>{post.title}</h1>
+    <p class="meta">{[post.author, post.date && fmt(post.date)].filter(Boolean).join(' · ')}</p>
+    {post.cover?.asset && <img class="cover" src={img(post.cover, 1400)} alt="" />}
+    <Fragment set:html={html} />
+  </article>
+</Base>

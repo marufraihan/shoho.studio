@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro'
+import {getData} from '../lib/sanity.js'
+const {booking: b} = await getData()
+const form = b.formUrl ? b.formUrl + (b.formUrl.includes('?') ? '&' : '?') + 'isIframeEmbed=1' : null
+---
+<Base current="/request-book-niketon" title="Request Book" description="Request a desk, meeting room or private room at Shoho Studio, Niketon.">
+  <header class="page-head">
+    <h1>{b.title || 'REQUEST BOOKING'}</h1>
+    {b.intro && <p>{b.intro}</p>}
+  </header>
+  <section class="booking">
+    {form ? (
+      <iframe id="jotform" class="form" src={form} title="Booking request form" allow="geolocation; microphone; camera" scrolling="no"></iframe>
+    ) : (
+      <p>The booking form is not available right now. Please email us instead.</p>
+    )}
+  </section>
+  <script>
+    // JotForm tells the page how tall the form is, so the frame fits without a scrollbar.
+    const f = document.getElementById('jotform')
+    window.addEventListener('message', (e) => {
+      if (!f || typeof e.data !== 'string' || !/jotform/.test(e.origin)) return
+      const [kind, value] = e.data.split(':')
+      if (kind === 'setHeight' && Number(value) > 0) f.style.height = value + 'px'
+      if (kind === 'scrollIntoView') f.scrollIntoView()
+    })
+  </script>
+</Base>

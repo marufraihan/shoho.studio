@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro'
+import {getData} from '../lib/sanity.js'
+const {location: l} = await getData()
+---
+<Base current="/locations-niketon" title="Location" description="Shoho Studio coworking space, Niketon, Dhaka 1212 — address, map and contact.">
+  <header class="page-head"><h1>{l.title || 'OUR LOCATION'}</h1></header>
+  <section class="location">
+    <div class="loc-info">
+      <h2>{l.name}</h2>
+      {l.kind && <p class="kind">{l.kind}</p>}
+      {l.address && <address>{l.address.split('\n').map((line) => <>{line}<br /></>)}</address>}
+      <h3>Contact</h3>
+      {l.phone && <p><a href={`tel:${l.phone.replace(/[^+\d]/g, '')}`}>{l.phone}</a></p>}
+      {l.email && <p><a href={`mailto:${l.email}`}>{l.email}</a></p>}
+      {l.mapLink && <p><a class="btn" href={l.mapLink} target="_blank" rel="noopener">Open in Google Maps</a></p>}
+    </div>
+    {l.mapEmbed && (
+      <iframe class="map" src={l.mapEmbed} title={`Map: ${l.name || 'Shoho Studio'}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    )}
+  </section>
+</Base>

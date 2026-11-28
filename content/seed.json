@@ -1,0 +1,845 @@
+[
+ {
+  "_id": "settings",
+  "_type": "settings",
+  "name": "Shoho Studio",
+  "seoDescription": "Shoho Studio is a coworking space in Niketon, Dhaka for young artists, architects, designers, photographers, content creators and entrepreneurs. Day passes, dedicated desks, meeting rooms and a private room.",
+  "logo": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-ba27eb87092468d6834c228ed3bc049c7621937f-952x1499-png"
+   }
+  },
+  "slides": [
+   {
+    "_type": "image",
+    "_key": "k0001",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4c987ddde2c6fa8a5913ffff2f67286a1eb32f0a-3374x2531-jpg"
+    },
+    "alt": "Flexible desks at Shoho Studio"
+   },
+   {
+    "_type": "image",
+    "_key": "k0002",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-acc16dffdca44a8fc59f8ecd6bc4fac5537c8367-6000x4000-jpg"
+    },
+    "alt": "Shoho Studio workspace"
+   },
+   {
+    "_type": "image",
+    "_key": "k0003",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-67e11801907713d2af2079b7e27a3034310d5aac-6000x4000-jpg"
+    },
+    "alt": "Shoho Studio workspace"
+   },
+   {
+    "_type": "image",
+    "_key": "k0004",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-28c5b62576aa7e3a2bfdd53bab337261ba9d8cfa-6000x4000-jpg"
+    },
+    "alt": "Small meeting room"
+   },
+   {
+    "_type": "image",
+    "_key": "k0005",
+    "asset": {
+     "_type": "reference",
+     "_ref": "image-4a8f131d398041b36b634faa9c617ff83e7fa9d2-6000x4000-jpg"
+    },
+    "alt": "Shoho Studio workspace"
+   }
+  ],
+  "interval": 5,
+  "address": "F-B4, H-06, R-07, B-C Niketon, Dhaka-1212",
+  "phone": "+8801973978575",
+  "email": "hello@shoho.studio",
+  "social": [
+   {
+    "_type": "link",
+    "_key": "k0006",
+    "label": "Instagram",
+    "url": "https://www.instagram.com/shoho.studio"
+   },
+   {
+    "_type": "link",
+    "_key": "k0007",
+    "label": "Facebook",
+    "url": "https://www.facebook.com/shoho.studio"
+   }
+  ],
+  "footer": "©2022-2023 by SHOHO STUDIO"
+ },
+ {
+  "_id": "spaces",
+  "_type": "spaces",
+  "title": "OUR SPACES",
+  "intro": "We are here to accommodate all your needs",
+  "categories": [
+   {
+    "_type": "space",
+    "_key": "k0008",
+    "title": "Dedicated Desks",
+    "photos": [
+     {
+      "_type": "image",
+      "_key": "k0009",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-2ff33adf06cd97a794066269d1412447e208cc68-6000x4000-jpg"
+      },
+      "alt": "Dedicated Desks"
+     },
+     {
+      "_type": "image",
+      "_key": "k000a",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-b10e1dbcc499743cff423004cf8a28c4291be4c5-4000x6000-jpg"
+      },
+      "alt": "Dedicated Desks"
+     },
+     {
+      "_type": "image",
+      "_key": "k000b",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-67e11801907713d2af2079b7e27a3034310d5aac-6000x4000-jpg"
+      },
+      "alt": "Dedicated Desks"
+     }
+    ]
+   },
+   {
+    "_type": "space",
+    "_key": "k000c",
+    "title": "Flexible Desks",
+    "photos": [
+     {
+      "_type": "image",
+      "_key": "k000d",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-4c987ddde2c6fa8a5913ffff2f67286a1eb32f0a-3374x2531-jpg"
+      },
+      "alt": "Flexible Desks"
+     },
+     {
+      "_type": "image",
+      "_key": "k000e",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-d1363262ddf86f8996f962af242d93ecf4d92512-5895x3930-jpg"
+      },
+      "alt": "Flexible Desks"
+     },
+     {
+      "_type": "image",
+      "_key": "k000f",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-acc16dffdca44a8fc59f8ecd6bc4fac5537c8367-6000x4000-jpg"
+      },
+      "alt": "Flexible Desks"
+     },
+     {
+      "_type": "image",
+      "_key": "k000g",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-d47798f5211751210b7ddc6fbf9ed27634f0efec-6000x4000-jpg"
+      },
+      "alt": "Flexible Desks"
+     }
+    ]
+   },
+   {
+    "_type": "space",
+    "_key": "k000h",
+    "title": "Meeting Room (Large)",
+    "photos": [
+     {
+      "_type": "image",
+      "_key": "k000i",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-1c768fe80eefd8f932a1feb92c3913334bd4980f-8135x3783-jpg"
+      },
+      "alt": "Meeting Room (Large)"
+     },
+     {
+      "_type": "image",
+      "_key": "k000j",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-70b5ef769be53629eac6c6d389edf9cdeb7709a7-5751x3834-jpg"
+      },
+      "alt": "Meeting Room (Large)"
+     },
+     {
+      "_type": "image",
+      "_key": "k000k",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-4a8f131d398041b36b634faa9c617ff83e7fa9d2-6000x4000-jpg"
+      },
+      "alt": "Meeting Room (Large)"
+     },
+     {
+      "_type": "image",
+      "_key": "k000l",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-bb987898cdb55d7fe58911bea5bb2eaa1ad8e586-6000x4000-jpg"
+      },
+      "alt": "Meeting Room (Large)"
+     }
+    ]
+   },
+   {
+    "_type": "space",
+    "_key": "k000m",
+    "title": "Meeting Room (Small)",
+    "photos": [
+     {
+      "_type": "image",
+      "_key": "k000n",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-28c5b62576aa7e3a2bfdd53bab337261ba9d8cfa-6000x4000-jpg"
+      },
+      "alt": "Meeting Room (Small)"
+     },
+     {
+      "_type": "image",
+      "_key": "k000o",
+      "asset": {
+       "_type": "reference",
+       "_ref": "image-fab6ff5c6c7e1f1a37a1e35ae1fb24f697a70181-6000x4000-jpg"
+      },
+      "alt": "Meeting Room (Small)"
+     }
+    ]
+   }
+  ],
+  "pricingTitle": "SPACES & PRICING PLANS",
+  "plans": [
+   {
+    "_type": "plan",
+    "_key": "k000s",
+    "title": "DAY PASS",
+    "image": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-d1363262ddf86f8996f962af242d93ecf4d92512-5895x3930-jpg"
+     },
+     "alt": "DAY PASS"
+    },
+    "prices": [
+     {
+      "_type": "price",
+      "_key": "k000p",
+      "amount": "300 BDT",
+      "unit": "Half-day"
+     },
+     {
+      "_type": "price",
+      "_key": "k000q",
+      "amount": "500 BDT",
+      "unit": "Full-day"
+     },
+     {
+      "_type": "price",
+      "_key": "k000r",
+      "amount": "5,000 BDT",
+      "unit": "12-days pass"
+     }
+    ]
+   },
+   {
+    "_type": "plan",
+    "_key": "k000u",
+    "title": "MONTHLY PASS",
+    "image": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-67e11801907713d2af2079b7e27a3034310d5aac-6000x4000-jpg"
+     },
+     "alt": "MONTHLY PASS"
+    },
+    "prices": [
+     {
+      "_type": "price",
+      "_key": "k000t",
+      "amount": "8,000 BDT",
+      "unit": "Month",
+      "note": "All-Access, Dedicated desk"
+     }
+    ]
+   },
+   {
+    "_type": "plan",
+    "_key": "k000x",
+    "title": "MEETING PASS",
+    "image": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-1c768fe80eefd8f932a1feb92c3913334bd4980f-8135x3783-jpg"
+     },
+     "alt": "MEETING PASS"
+    },
+    "prices": [
+     {
+      "_type": "price",
+      "_key": "k000v",
+      "amount": "500 BDT",
+      "unit": "Hour",
+      "note": "For 5-8 people"
+     },
+     {
+      "_type": "price",
+      "_key": "k000w",
+      "amount": "300 BDT",
+      "unit": "Hour",
+      "note": "For 2-4 people"
+     }
+    ]
+   },
+   {
+    "_type": "plan",
+    "_key": "k000z",
+    "title": "PRIVATE ROOM",
+    "image": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-37f4a72e0a2897418f6820f027e633ee07f07edb-1280x852-jpg"
+     },
+     "alt": "PRIVATE ROOM"
+    },
+    "prices": [
+     {
+      "_type": "price",
+      "_key": "k000y",
+      "amount": "15,000 BDT",
+      "unit": "Month"
+     }
+    ]
+   }
+  ],
+  "showBookButton": true,
+  "amenitiesTitle": "AMENITIES",
+  "amenities": [
+   {
+    "_type": "amenity",
+    "_key": "k0010",
+    "title": "TEA & DRINKING WATER",
+    "text": "Tea and drinking water are free. Access to refrigerator & microwave. Meal service available for lunch."
+   },
+   {
+    "_type": "amenity",
+    "_key": "k0011",
+    "title": "OFFICE SUPPLIES",
+    "text": "Printer for workspaces and TV in the meeting room"
+   },
+   {
+    "_type": "amenity",
+    "_key": "k0012",
+    "title": "HIGH-SPEED INTERNET",
+    "text": "A must neccessity"
+   },
+   {
+    "_type": "amenity",
+    "_key": "k0013",
+    "title": "AIR CONDITIONING",
+    "text": "Air conditioned meeting room."
+   },
+   {
+    "_type": "amenity",
+    "_key": "k0014",
+    "title": "CCTV CAMERA",
+    "text": "24/7 CCTV camera for security"
+   },
+   {
+    "_type": "amenity",
+    "_key": "k0015",
+    "title": "PERSONAL LOCKER",
+    "text": "Plenty of personal lockers and shelves"
+   }
+  ]
+ },
+ {
+  "_id": "location",
+  "_type": "location",
+  "title": "OUR LOCATION",
+  "name": "Shoho Studio Niketon",
+  "kind": "Coworking Space",
+  "address": "Flat- B4, House No-06, Road No-07, Block-C\nNiketon, Dhaka 1212, Bangladesh",
+  "phone": "+880 1953-331651",
+  "email": "hello@shoho.studio",
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2097.101525693751!2d90.41468432201115!3d23.77355074934596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c70c466e680f%3A0x79db73a45ec97e4d!2sShoho%20Studio!5e0!3m2!1sen!2sbd!4v1666264427628!5m2!1sen!2sbd",
+  "mapLink": "https://maps.google.com/?cid=8780739048291008077"
+ },
+ {
+  "_id": "booking",
+  "_type": "booking",
+  "title": "REQUEST BOOKING",
+  "intro": "Place your requirements, we will get back to you.",
+  "formUrl": "https://form.jotform.com/222924170666054"
+ },
+ {
+  "_id": "about",
+  "_type": "about",
+  "title": "ABOUT",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k0016",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0017",
+      "text": "Shoho Studio",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k0018",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0019",
+      "text": "Founded with the vision of fostering creativity and collaboration, Shoho Studio provides dynamic coworking spaces for freelancers, entrepreneurs, and small businesses. Our goal is to build an inspiring community where professionals can work in a flexible and supportive environment. We believe that a well-designed workspace can spark innovation and help individuals thrive.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "foundersTitle": "Meet the Founders",
+  "founders": [
+   {
+    "_type": "person",
+    "_key": "k001a",
+    "name": "Mazharul Haque",
+    "photo": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-6398f621cbd0f7214f4b8f10c99e473ae112e7a2-584x584-jpg"
+     },
+     "alt": "Mazharul Haque"
+    },
+    "links": [
+     {
+      "_type": "link",
+      "_key": "k001b",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/idesigndream"
+     },
+     {
+      "_type": "link",
+      "_key": "k001c",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mazhararven/"
+     }
+    ]
+   },
+   {
+    "_type": "person",
+    "_key": "k001d",
+    "name": "Maruf Raihan",
+    "photo": {
+     "_type": "image",
+     "asset": {
+      "_type": "reference",
+      "_ref": "image-742ac9a4e960150ff5c16868b8f6e52f7d25501c-800x800-jpg"
+     },
+     "alt": "Maruf Raihan"
+    },
+    "links": [
+     {
+      "_type": "link",
+      "_key": "k001e",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/mrf.raihan/"
+     },
+     {
+      "_type": "link",
+      "_key": "k001f",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mrf-raihan/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "post-5-ways-coworking-can-benefit-entrepreneurs-in-dhaka",
+  "_type": "post",
+  "title": "5 Ways Coworking Can Benefit Entrepreneurs in Dhaka",
+  "slug": {
+   "_type": "slug",
+   "current": "5-ways-coworking-can-benefit-entrepreneurs-in-dhaka"
+  },
+  "date": "2023-01-29",
+  "author": "Mazharul Haque",
+  "excerpt": "Dhaka is a city of possibility, and coworking spaces are the perfect way to maximize your potential.",
+  "cover": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-f9114d2fbdd1bfc6712f22d8da140e500afe3fc4-4032x3024-jpg"
+   }
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k001g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001h",
+      "text": "Dhaka is a city of possibility, and coworking spaces are the perfect way to maximize your potential. Coworking can help entrepreneurs increase their productivity and sales in Dhaka by providing an environment that is conducive to collaboration and creativity. Here are five ways coworking can benefit entrepreneurs in Dhaka:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001i",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001j",
+      "text": "1. Increased Productivity",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001l",
+      "text": "Working in a coworking space can help increase productivity as it provides a distraction-free environment where you can focus on work without any external interruptions. Imagine working from a flat in a Dhaka neighborhood, where there is load-shedding, call of household duty, and other distractions, and there is a coworking space where you can just go, grab a desk, and keep working.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001m",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001n",
+      "text": "2. Networking",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001p",
+      "text": "Coworking spaces provide an opportunity for entrepreneurs to meet like-minded people, exchange ideas, and collaborate on projects. This networking opportunity can lead to increased sales as you build relationships with potential customers or partners. You will be surprised to see how many entrepreneurs are working on hundreds of exciting projects in present Dhaka; you will probably find someone who knows someone who can be a great resource to your entrepreneurship journey.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001q",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001r",
+      "text": "3. Sense of Community",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001t",
+      "text": "Coworking spaces provide an opportunity for entrepreneurs to meet like-minded people, exchange ideas, and collaborate on projects. This networking opportunity can lead to increased sales as you build relationships with potential customers or partners. You will be surprised to see how many entrepreneurs are working on hundreds of exciting projects in present Dhaka; you will probably find someone who knows someone who can be a great resource to your entrepreneurship journey.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001u",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001v",
+      "text": "4. Flexibility",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001x",
+      "text": "Coworking spaces offer flexible options such as daily passes and monthly memberships, allowing you to work when it suits you best without committing to long-term contracts or leases. Let’s say an architect has a solo practice and needs to meet clients occasionally. Instead of renting an office while they are building their client group, they can simply use a meeting room in a coworking space for a client meeting and sometimes can rent desks on a daily basis to work. There are many ways how you pay as you need in a coworking space.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k001y",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k001z",
+      "text": "5. Office Space at Lower Costs",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k0020",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0021",
+      "text": "Entrepreneurs, when they have a limited budget at the beginning, must be smart to spend their budgets. One of the big portions can eat up to set up an office space which requires long-term advance for rent, security deposit, furnishing, staffing, and whatnot. Often, they do not even know if their startup ideas will click or not to commit to huge office overhead. Besides these, they must look legitimate to their clients and potential investors by showing them they work in a professional environment. Here comes the coworking space as a great solution. One can have a dedicated desk just for a few thousand Taka per month in a coworking space, with access to other features an office can offer, such as a meeting room, Wi-Fi, reception service, and so on.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k0022",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0023",
+      "text": "Working in a coworking space brings a lot of benefits to entrepreneurs. When their dreams are big, and resources are limited, they need to be smart enough to optimize their budget and resources. There are many coworking spaces already in Dhaka. If you can set your mind today, you can just call or walk-in to book a space with any of them and have your own space to work as early as today.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "post-coworking-the-way-of-sharing",
+  "_type": "post",
+  "title": "Coworking: The Way of Sharing",
+  "slug": {
+   "_type": "slug",
+   "current": "coworking-the-way-of-sharing"
+  },
+  "date": "2023-01-21",
+  "author": "Mazharul Haque",
+  "excerpt": "What is coworking? It may be something new in Bangladesh, but this is very well practiced around the world.",
+  "cover": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-acc16dffdca44a8fc59f8ecd6bc4fac5537c8367-6000x4000-jpg"
+   }
+  },
+  "body": [
+   {
+    "_type": "block",
+    "_key": "k0024",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0025",
+      "text": "What is coworking? It may be something new in Bangladesh, but this is very well practiced around the world. Even in Bangladesh, the coworking trend started a decade ago. According to the dictionary, the definition of coworking is, \"the use of an office or other working environment by people who are self-employed or working for different employers, typically so as to share equipment, ideas, and knowledge.\" In this 21st century, it became a formal form of sharing, specifically the workspace; but we have been practicing the culture of sharing, even as Bangladeshi, for centuries.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k0026",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0027",
+      "text": "The Age-old Sharing Culture",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k0028",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k0029",
+      "text": "Remember that back in the old days, when we were suddenly short of tealeaf or sugar, we would always ask our next-door neighbor if they can spare some. During the black & white television era, our living rooms were open to our neighbors who did not have television, so we all could watch the weekly Bengali movies together in the afternoon on Fridays. Every teen in the neighborhood did not have to bring their own cricket bat & ball to play when they could play with others, or they probably would raise money to buy a couple of bats and balls. Traditionally, Bangladeshis are open-hearted people, and they are willing to share many things.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002a",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002b",
+      "text": "The Modern Way of Sharing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002d",
+      "text": "In modern days, we often share our Netflix passwords with friends & families. When lifestyles are getting materialistic and expensive, it actually makes sense to share the resources and optimize usage. Let's take an example of a 'camping tent'. If someone goes camping once a year for a couple of days, it is probably not worth spending so much money to buy a tent on his or her own. And it is a kind of a waste of resources when the tent lies above the almirah in dust for the rest of the year. What can be the smart alternative? A group of trekking enthusiasts could collectively buy one or two tents, and take turns going camping at different times of the year. It is cost-effective, optimizes the use of resources, and is environmentally friendly. Even the 'Autobiography of a Camping Tent' will have full of stories all year round.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002e",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002f",
+      "text": "Sharing the Office Space",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002h",
+      "text": "When people plan to provide professional services or operate their businesses, they usually require to have a workspace where they can meet their clients and operate their businesses. It is a huge task and it requires a good amount of investment of money, time, and energy to set up a physical workspace or private office. Often, the private office owner needs to pay for the office rents amenities for a long period while their businesses are yet to see any profit, or during a business downtime like Covid-19. A modern alternative to this 'Private Office' can be defined as a 'Public Office' or 'Shared Office', where it is open to other people too. We have seen where few businesses share one office space, sometimes they sublet to other businesses to minimize the cost of operating the office space. For many businesses, this is a smart move to start and continue to operate. Let's imagine, a business owner is paying for the 100 sft meeting room which they use only a couple of hours a week. Rest of the week, the room stays empty. The same business owner is paying a few thousand Taka for high-speed internet & Wi-Fi, which can be easily shared with 10 more people. Splitting these various office costs between 2-3 businesses, an office overhead can be reduced a lot. For new businesses, lesser operating expenses can help a lot to grow the business.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002i",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002j",
+      "text": "The Idea of Coworking",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002l",
+      "text": "The idea of coworking is a shared environment where people are willing to share the physical spaces, amenities, and resources. There are some differences between the above-mentioned shared office and the coworking space. In a shared office, only the tenants who share the costs and management have the access to the space. Instead of one business entity, now those few tenants have to bear the rent and amenities when there is a business downfall. But in coworking spaces, the physical space is leased or owned by a coworking space operator, who bears the rents for the long term, furnishes the space, provides many services required to run a business in a professional condition, and manages the space and the coworking community. They make the space open to the public who can usually use the space in a pay-per-use model. Let's say, someone needs a desk but not a meeting room, they can just pay for the desk. Someone only meets a client couple of times a month, they can just book the meeting room, and only pay for that duration. There is no such long-term commitment, there is no stress in managing an office. One does not need to wait to save a lot of money to start a business when one can just simply book a desk or a meeting room today, and start using that space tomorrow for a few hundred Taka.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "k002m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "k002n",
+      "text": "For many Bangladeshis, the coworking culture is still new. Who thought a couple of years ago that we will be so used to ride-sharing or food delivery services in our day-to-day urban life? The wind of change comes to Bangladesh a little late, but it comes eventually. Collectively, we have to work together to accept the positive changes and adapt ourselves to the new environments. We have to cultivate modern ways of using workspaces, localize the ways of sharing, and create a coworking community & culture for us in Bangladesh.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

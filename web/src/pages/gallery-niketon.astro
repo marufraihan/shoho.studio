@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro'
+import {getData, img, srcset} from '../lib/sanity.js'
+const {spaces: p} = await getData()
+const cats = (p.categories || []).filter((c) => c.photos?.length)
+const plans = p.plans || []
+const amenities = p.amenities || []
+---
+<Base current="/gallery-niketon" title="Workspaces" description="Dedicated desks, flexible desks, meeting rooms and a private room at Shoho Studio, Niketon, Dhaka.">
+  <header class="page-head">
+    <h1>{p.title || 'OUR SPACES'}</h1>
+    {p.intro && <p>{p.intro}</p>}
+  </header>
+
+  {cats.map((c) => (
+    <section class="space">
+      <h2>{c.title}</h2>
+      <div class={`grid n${Math.min(c.photos.length, 4)}`}>
+        {c.photos.filter((ph) => ph.asset).map((ph) => (
+          <a href={img(ph, 2400)} class="lb" data-alt={ph.alt || c.title}>
+            <img src={img(ph, 1200)} srcset={srcset(ph, [600, 1200, 1800])} sizes="(max-width: 700px) 100vw, 50vw" alt={ph.alt || c.title} loading="lazy" />
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  {plans.length > 0 && (
+    <section class="pricing" id="pricing">
+      <h2 class="sec-title">{p.pricingTitle || 'SPACES & PRICING PLANS'}</h2>
+      <div class="plans">
+        {plans.map((pl) => (
+          <article class="plan">
+            {pl.image?.asset && <img src={img(pl.image, 640, 580)} alt={pl.image.alt || pl.title} loading="lazy" width="320" height="290" />}
+            <div>
+              <h3>{pl.title}</h3>
+              <ul>
+                {(pl.prices || []).map((pr) => (
+                  <li><strong>{pr.amount}</strong>{pr.unit && <span> / {pr.unit}</span>}{pr.note && <small>{pr.note}</small>}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+      {p.showBookButton !== false && <p class="cta"><a class="btn" href="/request-book-niketon">Request Book</a></p>}
+    </section>
+  )}
+
+  {amenities.length > 0 && (
+    <section class="amenities">
+      <h2 class="sec-title">{p.amenitiesTitle || 'AMENITIES'}</h2>
+      <ul>
+        {amenities.map((a) => (
+          <li><h3>{a.title}</h3>{a.text && <p>{a.text}</p>}</li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <dialog class="lightbox" aria-label="Photo">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous photo">‹</button>
+    <img alt="" />
+    <button class="lb-next" aria-label="Next photo">›</button>
+  </dialog>
+  <script>
+    const links = [...document.querySelectorAll('a.lb')]
+    const dlg = document.querySelector('.lightbox')
+    const pic = dlg.querySelector('img')
+    let i = 0
+    const show = (n) => { i = (n + links.length) % links.length; pic.src = links[i].href; pic.alt = links[i].dataset.alt || '' }
+    links.forEach((a, n) => a.addEventListener('click', (e) => { e.preventDefault(); show(n); dlg.showModal() }))
+    dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close())
+    dlg.querySelector('.lb-next').addEventListener('click', () => show(i + 1))
+    dlg.querySelector('.lb-prev').addEventListener('click', () => show(i - 1))
+    dlg.addEventListener('click', (e) => e.target === dlg && dlg.close())
+    document.addEventListener('keydown', (e) => { if (!dlg.open) return; if (e.key === 'ArrowRight') show(i + 1); if (e.key === 'ArrowLeft') show(i - 1) })
+  </script>
+</Base>

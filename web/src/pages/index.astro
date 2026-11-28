@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro'
+import {getData, img, srcset} from '../lib/sanity.js'
+const {settings: s} = await getData()
+const slides = (s.slides || []).filter((x) => x?.asset)
+const interval = Math.max(2, s.interval || 5) * 1000
+---
+<Base current="/" home>
+  <h1 class="sr-only">{s.name || 'Shoho Studio'} — coworking space in Niketon, Dhaka</h1>
+  <section class="slides" aria-roledescription="carousel" aria-label="Photos of Shoho Studio" data-interval={interval}>
+    {slides.map((sl, i) => (
+      <img
+        class={i === 0 ? 'on' : ''}
+        src={img(sl, 1600)}
+        srcset={srcset(sl)}
+        sizes="100vw"
+        alt={sl.alt || ''}
+        loading={i === 0 ? 'eager' : 'lazy'}
+        fetchpriority={i === 0 ? 'high' : undefined}
+      />
+    ))}
+    {slides.length > 1 && (
+      <>
+        <button class="prev" aria-label="Previous photo">‹</button>
+        <button class="next" aria-label="Next photo">›</button>
+        <p class="count" aria-live="polite"><span>1</span>/{slides.length}</p>
+      </>
+    )}
+  </section>
+  <script>
+    const box = document.querySelector('.slides')
+    const imgs = [...box.querySelectorAll('img')]
+    if (imgs.length > 1) {
+      const ms = Number(box.dataset.interval) || 5000
+      const num = box.querySelector('.count span')
+      let i = 0
+      const go = (n) => { imgs[i].classList.remove('on'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('on'); num.textContent = i + 1 }
+      let t = setInterval(() => go(i + 1), ms)
+      const reset = () => { clearInterval(t); t = setInterval(() => go(i + 1), ms) }
+      box.querySelector('.next').addEventListener('click', () => { go(i + 1); reset() })
+      box.querySelector('.prev').addEventListener('click', () => { go(i - 1); reset() })
+      let x0 = null
+      box.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), {passive: true})
+      box.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); reset() } x0 = null })
+    }
+  </script>
+</Base>

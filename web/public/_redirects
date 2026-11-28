@@ -1,0 +1,11 @@
+# Old Wix URLs
+/home          /                       301
+/post/:slug    /blog/:slug             301
+/gallery       /gallery-niketon        301
+/location      /locations-niketon      301
+# Shoho Plus is not part of this site
+/plus          /                       301
+/plus/*        /                       301
+/account/*     /                       301
+/about-7       /                       301
+/profile/*     /about                  301

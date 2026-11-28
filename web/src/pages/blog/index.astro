@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro'
+import {getData, img} from '../../lib/sanity.js'
+const {posts} = await getData()
+const fmt = (d) => new Date(d).toLocaleDateString('en-US', {year: 'numeric', month: 'short', day: 'numeric'})
+---
+<Base current="/blog" title="Blog">
+  <header class="page-head"><h1>BLOG</h1></header>
+  <section class="blog">
+    {posts.length === 0 ? (
+      <p>Posts will appear here once they are published.</p>
+    ) : (
+      <ul class="posts">
+        {posts.map((p) => (
+          <li>
+            <a href={`/blog/${p.slug.current}`}>
+              {p.cover?.asset && <img src={img(p.cover, 800, 600)} alt="" loading="lazy" width="400" height="300" />}
+              <div>
+                <p class="meta">{[p.author, p.date && fmt(p.date)].filter(Boolean).join(' · ')}</p>
+                <h2>{p.title}</h2>
+                {p.excerpt && <p>{p.excerpt}</p>}
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </section>
+</Base>
