@@ -6,14 +6,14 @@ const amenities = p.amenities || []
 ---
 {plans.length > 0 && (
     <section class="pricing" id="pricing">
-      <h2 class="sec-title">{p.pricingTitle || 'SPACES & PRICING PLANS'}</h2>
-      <div class="plans">
+      <h2 class="sec-title reveal">{p.pricingTitle || 'SPACES & PRICING PLANS'}</h2>
+      <div class="plans" data-stagger>
         {plans.map((pl) => (
           <article class="plan">
             {pl.image?.asset && <img src={img(pl.image, 640, 580)} alt={pl.image.alt || pl.title} loading="lazy" width="320" height="290" />}
             <div>
               <h3>{pl.title}</h3>
-              <ul>
+              <ul data-stagger>
                 {(pl.prices || []).map((pr) => (
                   <li><strong>{pr.amount}</strong>{pr.unit && <span> / {pr.unit}</span>}{pr.note && <small>{pr.note}</small>}</li>
                 ))}
@@ -22,14 +22,14 @@ const amenities = p.amenities || []
           </article>
         ))}
       </div>
-      {p.showBookButton !== false && <p class="cta"><a class="btn" href="/request-book-niketon">Request Book</a></p>}
+      {p.showBookButton !== false && <p class="cta reveal"><a class="btn" href="/request-book-niketon">Request Book</a></p>}
     </section>
   )}
 
   {amenities.length > 0 && (
     <section class="amenities">
-      <h2 class="sec-title">{p.amenitiesTitle || 'AMENITIES'}</h2>
-      <ul>
+      <h2 class="sec-title reveal">{p.amenitiesTitle || 'AMENITIES'}</h2>
+      <ul data-stagger>
         {amenities.map((a) => (
           <li><h3>{a.title}</h3>{a.text && <p>{a.text}</p>}</li>
         ))}

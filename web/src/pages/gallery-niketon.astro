@@ -12,8 +12,8 @@ const cats = (p.categories || []).filter((c) => c.photos?.length)
 
   {cats.map((c) => (
     <section class="space">
-      <h2>{c.title}</h2>
-      <div class={`grid n${Math.min(c.photos.length, 4)}`}>
+      <h2 class="reveal">{c.title}</h2>
+      <div class={`grid n${Math.min(c.photos.length, 4)}`} data-stagger>
         {c.photos.filter((ph) => ph.asset).map((ph) => (
           <a href={img(ph, 2400)} class="lb" data-alt={ph.alt || c.title}>
             <img src={img(ph, 1200)} srcset={srcset(ph, [600, 1200, 1800])} sizes="(max-width: 700px) 100vw, 50vw" alt={ph.alt || c.title} loading="lazy" />

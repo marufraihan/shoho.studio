@@ -30,6 +30,7 @@ const icon = (label = '') => {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
     <title>{fullTitle}</title>
     {desc && <meta name="description" content={desc} />}
     <link rel="canonical" href={canonical} />
@@ -87,6 +88,20 @@ const icon = (label = '') => {
       btn.addEventListener('click', () => set(true))
       close.addEventListener('click', () => set(false))
       document.addEventListener('keydown', (e) => e.key === 'Escape' && !menu.hidden && (set(false), btn.focus()))
+
+      // Header shadow once the page is scrolled
+      const top = document.querySelector('.top')
+      const onScroll = () => top.classList.toggle('scrolled', window.scrollY > 8)
+      onScroll()
+      window.addEventListener('scroll', onScroll, {passive: true})
+
+      // Reveal blocks as they scroll into view (children of [data-stagger] come in one after another)
+      const targets = document.querySelectorAll('.reveal, [data-stagger] > *')
+      document.querySelectorAll('[data-stagger]').forEach((g) => [...g.children].forEach((c, i) => c.style.setProperty('--d', `${Math.min(i, 8) * 80}ms`)))
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target) } }), {rootMargin: '0px 0px -8% 0px', threshold: 0.08})
+        targets.forEach((t) => io.observe(t))
+      } else targets.forEach((t) => t.classList.add('in'))
     </script>
   </body>
 </html>

@@ -6,7 +6,7 @@ const {location: l} = await getData()
 <Base current="/locations-niketon" title="Location" description="Shoho Studio coworking space, Niketon, Dhaka 1212 — address, map and contact.">
   <header class="page-head"><h1>{l.title || 'OUR LOCATION'}</h1></header>
   <section class="location">
-    <div class="loc-info">
+    <div class="loc-info reveal">
       <h2>{l.name}</h2>
       {l.kind && <p class="kind">{l.kind}</p>}
       {l.address && <address>{l.address.split('\n').map((line) => <>{line}<br /></>)}</address>}
@@ -16,7 +16,7 @@ const {location: l} = await getData()
       {l.mapLink && <p><a class="btn" href={l.mapLink} target="_blank" rel="noopener">Open in Google Maps</a></p>}
     </div>
     {l.mapEmbed && (
-      <iframe class="map" src={l.mapEmbed} title={`Map: ${l.name || 'Shoho Studio'}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <iframe class="map reveal" src={l.mapEmbed} title={`Map: ${l.name || 'Shoho Studio'}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     )}
   </section>
 </Base>

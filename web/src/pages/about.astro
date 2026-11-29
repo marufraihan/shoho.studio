@@ -8,11 +8,11 @@ const founders = a.founders || []
 ---
 <Base current="/about" title="About" description="About Shoho Studio, a coworking space in Niketon, Dhaka, and its founders.">
   <header class="page-head"><h1>{a.title || 'ABOUT'}</h1></header>
-  <section class="prose about-text"><Fragment set:html={html} /></section>
+  <section class="prose about-text reveal"><Fragment set:html={html} /></section>
   {founders.length > 0 && (
     <section class="founders">
-      <h2 class="sec-title">{a.foundersTitle || 'Meet the Founders'}</h2>
-      <ul>
+      <h2 class="sec-title reveal">{a.foundersTitle || 'Meet the Founders'}</h2>
+      <ul data-stagger>
         {founders.map((f) => (
           <li>
             {f.photo?.asset && <img src={img(f.photo, 668, 668)} alt={f.photo.alt || f.name} width="334" height="334" loading="lazy" />}

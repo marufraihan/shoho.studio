@@ -17,7 +17,7 @@ const fallbackEmail = s.email || 'hello@shoho.studio'
     {b.intro && <p>{b.intro}</p>}
   </header>
   <section class="booking">
-    <form id="book" class="bform" data-endpoint={endpoint} data-cc={cc} data-subject={subject} novalidate>
+    <form id="book" class="bform reveal" data-endpoint={endpoint} data-cc={cc} data-subject={subject} novalidate>
       <div class="row2">
         <label>Name <span class="req">*</span><input name="Name" autocomplete="name" required /></label>
         <label>Email <span class="req">*</span><input name="email" type="email" autocomplete="email" required /></label>
