@@ -140,7 +140,8 @@ strong { font-weight: 700; }
 .bform legend { font: 400 15px var(--display); margin-bottom: 8px; padding: 0; }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px 16px; }
-.bform .check { display: flex; align-items: center; gap: 8px; font: 300 15px var(--text); cursor: pointer; }
+.bform .check { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; font: 300 15px var(--text); cursor: pointer; }
+.bform .check > input { flex: 0 0 auto; }
 .bform .check input { width: 18px; height: 18px; accent-color: var(--ink); }
 .req { color: #b0413e; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
