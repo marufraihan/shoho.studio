@@ -32,7 +32,6 @@ const btn = s.overlayButton?.label && s.overlayButton?.url ? s.overlayButton : n
       <>
         <button class="prev" aria-label="Previous photo">‹</button>
         <button class="next" aria-label="Next photo">›</button>
-        <p class="count" aria-live="polite"><span>1</span>/{slides.length}</p>
       </>
     )}
   </section>
@@ -44,9 +43,8 @@ const btn = s.overlayButton?.label && s.overlayButton?.url ? s.overlayButton : n
     const imgs = [...box.querySelectorAll(':scope > img')]
     if (imgs.length > 1) {
       const ms = Number(box.dataset.interval) || 5000
-      const num = box.querySelector('.count span')
       let i = 0
-      const go = (n) => { imgs[i].classList.remove('on'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('on'); num.textContent = i + 1 }
+      const go = (n) => { imgs[i].classList.remove('on'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('on')}
       let t = setInterval(() => go(i + 1), ms)
       const reset = () => { clearInterval(t); t = setInterval(() => go(i + 1), ms) }
       box.querySelector('.next').addEventListener('click', () => { go(i + 1); reset() })
