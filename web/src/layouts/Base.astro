@@ -60,7 +60,7 @@ const icon = (label = '') => {
     </nav>
     <main id="main"><slot /></main>
     <footer class="foot">
-      {!home && social.length > 0 && (
+      {social.length > 0 && (
         <ul class="social">
           {social.map((l) => (
             <li><a href={l.url} target="_blank" rel="noopener" aria-label={l.label}><Fragment set:html={icon(l.label)} /></a></li>

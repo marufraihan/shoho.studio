@@ -11,10 +11,10 @@ Website for Shoho Studio (coworking space, Niketon, Dhaka), migrated from Wix (N
 ## Pages
 | Page | URL |
 |---|---|
-| Home (slideshow only) | `/` |
+| Home (slideshow with colour overlay, pricing, amenities) | `/` |
 | Location | `/locations-niketon` |
-| Request Booking (JotForm) | `/request-book-niketon` |
-| Gallery (Our Spaces, pricing, amenities) | `/gallery-niketon` |
+| Request Booking (own form, emailed via FormSubmit) | `/request-book-niketon` |
+| Gallery (Our Spaces) | `/gallery-niketon` |
 | About | `/about` |
 | Blog | `/blog` (old `/post/...` links redirect) |
 
@@ -22,7 +22,11 @@ Website for Shoho Studio (coworking space, Niketon, Dhaka), migrated from Wix (N
 Open `https://www.shoho.studio/studio` (until the domain moves: `https://shoho-studio-5il.pages.dev/studio`), log in, edit, press **Publish**.
 A webhook tells Cloudflare Pages to rebuild; changes are live in about 1–2 minutes.
 
-The booking form itself is edited in JotForm (form 222924170666054); the CMS only holds its link.
+## Booking form emails
+The form on /request-book-niketon sends each request by email through FormSubmit (formsubmit.co, free, no account).
+Recipients are set in the CMS under **Request Booking form → Who gets the emails**: one main recipient plus any number of CC addresses.
+The first request to a new main recipient triggers a one-time “Activate form” email from FormSubmit to that address; click it, or requests are not delivered.
+After activation FormSubmit also sends an alias code; it can replace the email in “Main recipient” to keep the address out of the page.
 
 ## Hosting
 - Cloudflare Pages project `shoho-studio` (https://shoho-studio-5il.pages.dev, account plus.maruf@gmail.com), connected to this repo, branch `main`.

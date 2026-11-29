@@ -3,10 +3,8 @@ import Base from '../layouts/Base.astro'
 import {getData, img, srcset} from '../lib/sanity.js'
 const {spaces: p} = await getData()
 const cats = (p.categories || []).filter((c) => c.photos?.length)
-const plans = p.plans || []
-const amenities = p.amenities || []
 ---
-<Base current="/gallery-niketon" title="Workspaces" description="Dedicated desks, flexible desks, meeting rooms and a private room at Shoho Studio, Niketon, Dhaka.">
+<Base current="/gallery-niketon" title="Workspaces" description="Photos of the dedicated desks, flexible desks and meeting rooms at Shoho Studio, Niketon, Dhaka.">
   <header class="page-head">
     <h1>{p.title || 'OUR SPACES'}</h1>
     {p.intro && <p>{p.intro}</p>}
@@ -24,39 +22,6 @@ const amenities = p.amenities || []
       </div>
     </section>
   ))}
-
-  {plans.length > 0 && (
-    <section class="pricing" id="pricing">
-      <h2 class="sec-title">{p.pricingTitle || 'SPACES & PRICING PLANS'}</h2>
-      <div class="plans">
-        {plans.map((pl) => (
-          <article class="plan">
-            {pl.image?.asset && <img src={img(pl.image, 640, 580)} alt={pl.image.alt || pl.title} loading="lazy" width="320" height="290" />}
-            <div>
-              <h3>{pl.title}</h3>
-              <ul>
-                {(pl.prices || []).map((pr) => (
-                  <li><strong>{pr.amount}</strong>{pr.unit && <span> / {pr.unit}</span>}{pr.note && <small>{pr.note}</small>}</li>
-                ))}
-              </ul>
-            </div>
-          </article>
-        ))}
-      </div>
-      {p.showBookButton !== false && <p class="cta"><a class="btn" href="/request-book-niketon">Request Book</a></p>}
-    </section>
-  )}
-
-  {amenities.length > 0 && (
-    <section class="amenities">
-      <h2 class="sec-title">{p.amenitiesTitle || 'AMENITIES'}</h2>
-      <ul>
-        {amenities.map((a) => (
-          <li><h3>{a.title}</h3>{a.text && <p>{a.text}</p>}</li>
-        ))}
-      </ul>
-    </section>
-  )}
 
   <dialog class="lightbox" aria-label="Photo">
     <button class="lb-close" aria-label="Close">×</button>

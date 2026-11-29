@@ -1,13 +1,17 @@
 ---
 import Base from '../layouts/Base.astro'
+import PricingAmenities from '../components/PricingAmenities.astro'
 import {getData, img, srcset} from '../lib/sanity.js'
-const {settings: s} = await getData()
+const {settings: s, spaces} = await getData()
 const slides = (s.slides || []).filter((x) => x?.asset)
 const interval = Math.max(2, s.interval || 5) * 1000
+const hex = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(s.overlayColor || '') ? s.overlayColor : '#003a46'
+const strength = Math.min(100, Math.max(0, s.overlayOpacity ?? 45)) / 100
+const logo = s.overlayLogo !== false ? s.logoWhite : null
+const btn = s.overlayButton?.label && s.overlayButton?.url ? s.overlayButton : null
 ---
 <Base current="/" home>
-  <h1 class="sr-only">{s.name || 'Shoho Studio'} — coworking space in Niketon, Dhaka</h1>
-  <section class="slides" aria-roledescription="carousel" aria-label="Photos of Shoho Studio" data-interval={interval}>
+  <section class="slides" aria-roledescription="carousel" aria-label="Photos of Shoho Studio" data-interval={interval} style={`--overlay:${hex};--overlay-a:${strength}`}>
     {slides.map((sl, i) => (
       <img
         class={i === 0 ? 'on' : ''}
@@ -19,6 +23,11 @@ const interval = Math.max(2, s.interval || 5) * 1000
         fetchpriority={i === 0 ? 'high' : undefined}
       />
     ))}
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="hero">
+      <h1>{logo?.asset ? <img src={img(logo, 600)} alt={s.name || 'Shoho Studio'} /> : <span>{s.name || 'Shoho Studio'}</span>}<span class="sr-only"> — coworking space in Niketon, Dhaka</span></h1>
+      {btn && <a class="btn btn-light" href={btn.url}>{btn.label}</a>}
+    </div>
     {slides.length > 1 && (
       <>
         <button class="prev" aria-label="Previous photo">‹</button>
@@ -27,9 +36,12 @@ const interval = Math.max(2, s.interval || 5) * 1000
       </>
     )}
   </section>
+
+  <PricingAmenities p={spaces} />
+
   <script>
     const box = document.querySelector('.slides')
-    const imgs = [...box.querySelectorAll('img')]
+    const imgs = [...box.querySelectorAll(':scope > img')]
     if (imgs.length > 1) {
       const ms = Number(box.dataset.interval) || 5000
       const num = box.querySelector('.count span')

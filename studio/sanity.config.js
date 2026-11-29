@@ -5,10 +5,10 @@ import {schemaTypes} from './schemas/index.js'
 
 // One-of-a-kind documents (no "create new", no delete).
 const SINGLETONS = [
-  {id: 'settings', title: 'Site settings & Home slideshow'},
-  {id: 'spaces', title: 'Gallery (Our Spaces, pricing, amenities)'},
+  {id: 'settings', title: 'Home slideshow & site settings'},
+  {id: 'spaces', title: 'Pricing, amenities & gallery'},
   {id: 'location', title: 'Location'},
-  {id: 'booking', title: 'Request Booking'},
+  {id: 'booking', title: 'Request Booking form'},
   {id: 'about', title: 'About'},
 ]
 const SINGLETON_TYPES = SINGLETONS.map((s) => s.id)

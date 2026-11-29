@@ -27,9 +27,14 @@ export const settings = {
   fields: [
     {...photos('slides', 'Slideshow photos'), group: 'home', description: 'Shown full-screen on the home page, in this order. Drag to reorder.'},
     {name: 'interval', title: 'Seconds per photo', type: 'number', initialValue: 5, group: 'home', validation: (r) => r.min(2).max(30)},
+    {name: 'overlayColor', title: 'Overlay colour', type: 'string', initialValue: '#003a46', group: 'home', description: 'Colour laid over the slideshow photos, as a hex code, e.g. #003a46 (dark teal).', validation: (r) => r.regex(/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/, {name: 'hex colour'})},
+    {name: 'overlayOpacity', title: 'Overlay strength (%)', type: 'number', initialValue: 45, group: 'home', description: '0 = no overlay, 100 = solid colour.', validation: (r) => r.min(0).max(100)},
+    {name: 'overlayLogo', title: 'Show logo on the slideshow', type: 'boolean', initialValue: true, group: 'home'},
+    {name: 'overlayButton', title: 'Button on the slideshow', type: 'object', group: 'home', fields: [{name: 'label', type: 'string'}, {name: 'url', title: 'Link', type: 'string', description: 'e.g. /request-book-niketon'}]},
     {name: 'name', title: 'Site name', type: 'string', group: 'site', validation: (r) => r.required()},
     {name: 'seoDescription', title: 'Search engine description', type: 'text', rows: 2, group: 'site'},
     {name: 'logo', title: 'Logo', type: 'image', group: 'site'},
+    {name: 'logoWhite', title: 'Logo (white, for the slideshow)', type: 'image', group: 'site'},
     {name: 'address', title: 'Footer address', type: 'string', group: 'site'},
     {name: 'phone', title: 'Footer phone', type: 'string', group: 'site'},
     {name: 'email', title: 'Email', type: 'string', group: 'site'},
@@ -41,12 +46,12 @@ export const settings = {
 
 export const spaces = {
   name: 'spaces',
-  title: 'Gallery',
+  title: 'Pricing, amenities & gallery',
   type: 'document',
   groups: [
-    {name: 'gallery', title: 'Our Spaces', default: true},
-    {name: 'pricing', title: 'Pricing'},
-    {name: 'amenities', title: 'Amenities'},
+    {name: 'pricing', title: 'Pricing (home page)', default: true},
+    {name: 'amenities', title: 'Amenities (home page)'},
+    {name: 'gallery', title: 'Our Spaces (gallery page)'},
   ],
   fields: [
     {name: 'title', title: 'Heading', type: 'string', group: 'gallery'},
@@ -109,7 +114,7 @@ export const spaces = {
       of: [{type: 'object', name: 'amenity', fields: [{name: 'title', type: 'string'}, {name: 'text', type: 'text', rows: 2}], preview: {select: {title: 'title', subtitle: 'text'}}}],
     },
   ],
-  preview: {prepare: () => ({title: 'Gallery'})},
+  preview: {prepare: () => ({title: 'Pricing, amenities & gallery'})},
 }
 
 export const location = {
@@ -133,10 +138,26 @@ export const booking = {
   name: 'booking',
   title: 'Request Booking',
   type: 'document',
+  groups: [
+    {name: 'page', title: 'Page & form', default: true},
+    {name: 'email', title: 'Who gets the emails'},
+  ],
   fields: [
-    {name: 'title', title: 'Heading', type: 'string'},
-    {name: 'intro', title: 'Text above the form', type: 'string'},
-    {name: 'formUrl', title: 'JotForm link', type: 'url', description: 'The form is managed in JotForm (jotform.com). Paste the form’s link here.'},
+    {name: 'title', title: 'Heading', type: 'string', group: 'page'},
+    {name: 'intro', title: 'Text above the form', type: 'string', group: 'page'},
+    {name: 'passOptions', title: 'Pass choices', type: 'array', of: [{type: 'string'}], group: 'page', description: 'The options in “Which pass are you interested in?”.'},
+    {name: 'extras', title: '“Anything you’re going to need?” choices', type: 'array', of: [{type: 'string'}], group: 'page'},
+    {name: 'successMessage', title: 'Message after sending', type: 'string', group: 'page'},
+    {
+      name: 'sendTo',
+      title: 'Main recipient',
+      type: 'string',
+      group: 'email',
+      description: 'Email address (or the FormSubmit alias code) that receives every booking request. The first time the form is used, FormSubmit sends this address a one-time “Activate form” email; click it.',
+      validation: (r) => r.required(),
+    },
+    {name: 'cc', title: 'Also send to (CC)', type: 'array', of: [{type: 'string', validation: (r) => r.email()}], group: 'email', description: 'Every address here gets a copy of each request.'},
+    {name: 'subject', title: 'Email subject', type: 'string', group: 'email'},
   ],
   preview: {prepare: () => ({title: 'Request Booking'})},
 }

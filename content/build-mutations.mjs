@@ -27,6 +27,11 @@ docs.push({
     image(W('8bb0d22f25704e358e33da831338eb33'), 'Shoho Studio workspace'),
   ],
   interval: 5,
+  overlayColor: '#003a46',
+  overlayOpacity: 45,
+  overlayLogo: true,
+  overlayButton: {label: 'Request Book', url: '/request-book-niketon'},
+  logoWhite: {_type: 'image', asset: ref('50a00f_5d6d1ed06cf04fe789e265a242e7905e~mv2.png')},
   address: 'F-B4, H-06, R-07, B-C Niketon, Dhaka-1212',
   phone: '+8801973978575',
   email: 'hello@shoho.studio',
@@ -86,7 +91,12 @@ docs.push({
   _id: 'booking', _type: 'booking',
   title: 'REQUEST BOOKING',
   intro: 'Place your requirements, we will get back to you.',
-  formUrl: 'https://form.jotform.com/222924170666054',
+  passOptions: ['Day Pass', 'Monthly Pass', 'Meeting Pass (up to 8 people)', 'Meeting Pass (up to 4 people)', 'Private Room'],
+  extras: ['Tea or coffee', 'Snacks', 'Lunch', 'Printers', 'TV for presentation', 'White Board', 'Additional Hours'],
+  successMessage: 'Thank you! Your request has been sent. We will get back to you soon.',
+  sendTo: 'hello@shoho.studio',
+  cc: [],
+  subject: 'New booking request — Shoho Studio Niketon',
 })
 
 const link = (label, url) => ({_type: 'link', _key: key(), label, url})

@@ -59,6 +59,20 @@
    }
   ],
   "interval": 5,
+  "overlayColor": "#003a46",
+  "overlayOpacity": 45,
+  "overlayLogo": true,
+  "overlayButton": {
+   "label": "Request Book",
+   "url": "/request-book-niketon"
+  },
+  "logoWhite": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-387cbefbbbd231f4f020b2c441906d88fdc1794b-806x1270-png"
+   }
+  },
   "address": "F-B4, H-06, R-07, B-C Niketon, Dhaka-1212",
   "phone": "+8801973978575",
   "email": "hello@shoho.studio",
@@ -396,7 +410,26 @@
   "_type": "booking",
   "title": "REQUEST BOOKING",
   "intro": "Place your requirements, we will get back to you.",
-  "formUrl": "https://form.jotform.com/222924170666054"
+  "passOptions": [
+   "Day Pass",
+   "Monthly Pass",
+   "Meeting Pass (up to 8 people)",
+   "Meeting Pass (up to 4 people)",
+   "Private Room"
+  ],
+  "extras": [
+   "Tea or coffee",
+   "Snacks",
+   "Lunch",
+   "Printers",
+   "TV for presentation",
+   "White Board",
+   "Additional Hours"
+  ],
+  "successMessage": "Thank you! Your request has been sent. We will get back to you soon.",
+  "sendTo": "hello@shoho.studio",
+  "cc": [],
+  "subject": "New booking request — Shoho Studio Niketon"
  },
  {
   "_id": "about",

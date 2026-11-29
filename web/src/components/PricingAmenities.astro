@@ -1,0 +1,38 @@
+---
+import {img} from '../lib/sanity.js'
+const {p} = Astro.props
+const plans = p.plans || []
+const amenities = p.amenities || []
+---
+{plans.length > 0 && (
+    <section class="pricing" id="pricing">
+      <h2 class="sec-title">{p.pricingTitle || 'SPACES & PRICING PLANS'}</h2>
+      <div class="plans">
+        {plans.map((pl) => (
+          <article class="plan">
+            {pl.image?.asset && <img src={img(pl.image, 640, 580)} alt={pl.image.alt || pl.title} loading="lazy" width="320" height="290" />}
+            <div>
+              <h3>{pl.title}</h3>
+              <ul>
+                {(pl.prices || []).map((pr) => (
+                  <li><strong>{pr.amount}</strong>{pr.unit && <span> / {pr.unit}</span>}{pr.note && <small>{pr.note}</small>}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+      {p.showBookButton !== false && <p class="cta"><a class="btn" href="/request-book-niketon">Request Book</a></p>}
+    </section>
+  )}
+
+  {amenities.length > 0 && (
+    <section class="amenities">
+      <h2 class="sec-title">{p.amenitiesTitle || 'AMENITIES'}</h2>
+      <ul>
+        {amenities.map((a) => (
+          <li><h3>{a.title}</h3>{a.text && <p>{a.text}</p>}</li>
+        ))}
+      </ul>
+    </section>
+  )}
