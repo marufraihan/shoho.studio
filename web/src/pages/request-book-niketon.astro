@@ -19,12 +19,12 @@ const fallbackEmail = s.email || 'hello@shoho.studio'
   <section class="booking">
     <form id="book" class="bform reveal" data-endpoint={endpoint} data-cc={cc} data-subject={subject} novalidate>
       <div class="row2">
-        <label>Name <span class="req">*</span><input name="Name" autocomplete="name" required /></label>
-        <label>Email <span class="req">*</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label>Name <span class="req">*</span><input name="Name" maxlength="100" autocomplete="name" required /></label>
+        <label>Email <span class="req">*</span><input name="email" type="email" maxlength="254" autocomplete="email" required /></label>
       </div>
       <div class="row2">
-        <label>Phone number <span class="req">*</span><input name="Phone" type="tel" autocomplete="tel" required /></label>
-        <label>Company name<input name="Company" autocomplete="organization" /></label>
+        <label>Phone number <span class="req">*</span><input name="Phone" type="tel" maxlength="30" autocomplete="tel" required /></label>
+        <label>Company name<input name="Company" maxlength="120" autocomplete="organization" /></label>
       </div>
       <label>Which pass are you interested in? <span class="req">*</span>
         <select name="Pass" required>
@@ -57,7 +57,7 @@ const fallbackEmail = s.email || 'hello@shoho.studio'
         </div>
       </fieldset>
 
-      <label>Message<textarea name="Message" rows="4"></textarea></label>
+      <label>Message<textarea name="Message" rows="4" maxlength="2000"></textarea></label>
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
       <p class="err" role="alert" hidden></p>
       <button class="btn" type="submit">Send request</button>

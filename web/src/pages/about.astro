@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro'
 import {toHTML} from '@portabletext/to-html'
 import {getData, img} from '../lib/sanity.js'
+import {safeUrl} from '../lib/safe-url.js'
 const {about: a} = await getData()
 const html = toHTML(a.body || [])
 const founders = a.founders || []
@@ -19,7 +20,7 @@ const founders = a.founders || []
             <h3>{f.name}</h3>
             {f.role && <p>{f.role}</p>}
             {f.links?.length > 0 && (
-              <p class="links">{f.links.map((l) => <a href={l.url} target="_blank" rel="noopener">{l.label}</a>)}</p>
+              <p class="links">{f.links.map((l) => <a href={safeUrl(l.url)} target="_blank" rel="noopener">{l.label}</a>)}</p>
             )}
           </li>
         ))}

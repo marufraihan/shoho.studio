@@ -8,6 +8,7 @@ import '@fontsource/mulish/700.css'
 import '../styles/global.css'
 import {NAV} from '../lib/nav.js'
 import {getData, img} from '../lib/sanity.js'
+import {safeUrl} from '../lib/safe-url.js'
 
 const {title, description, current = '/', home = false, ogImage: og} = Astro.props
 const {settings: s} = await getData()
@@ -64,7 +65,7 @@ const icon = (label = '') => {
       {social.length > 0 && (
         <ul class="social">
           {social.map((l) => (
-            <li><a href={l.url} target="_blank" rel="noopener" aria-label={l.label}><Fragment set:html={icon(l.label)} /></a></li>
+            <li><a href={safeUrl(l.url)} target="_blank" rel="noopener" aria-label={l.label}><Fragment set:html={icon(l.label)} /></a></li>
           ))}
         </ul>
       )}

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro'
 import {getData} from '../lib/sanity.js'
+import {safeUrl, safeMapEmbed} from '../lib/safe-url.js'
 const {location: l} = await getData()
 ---
 <Base current="/locations-niketon" title="Location" description="Shoho Studio coworking space, Niketon, Dhaka 1212 — address, map and contact.">
@@ -13,10 +14,10 @@ const {location: l} = await getData()
       <h3>Contact</h3>
       {l.phone && <p><a href={`tel:${l.phone.replace(/[^+\d]/g, '')}`}>{l.phone}</a></p>}
       {l.email && <p><a href={`mailto:${l.email}`}>{l.email}</a></p>}
-      {l.mapLink && <p><a class="btn" href={l.mapLink} target="_blank" rel="noopener">Open in Google Maps</a></p>}
+      {l.mapLink && <p><a class="btn" href={safeUrl(l.mapLink)} target="_blank" rel="noopener">Open in Google Maps</a></p>}
     </div>
-    {l.mapEmbed && (
-      <iframe class="map reveal" src={l.mapEmbed} title={`Map: ${l.name || 'Shoho Studio'}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    {safeMapEmbed(l.mapEmbed) && (
+      <iframe class="map reveal" src={safeMapEmbed(l.mapEmbed)} title={`Map: ${l.name || 'Shoho Studio'}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     )}
   </section>
 </Base>

@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro'
 import PricingAmenities from '../components/PricingAmenities.astro'
 import {getData, img, srcset} from '../lib/sanity.js'
+import {safeUrl} from '../lib/safe-url.js'
 const {settings: s, spaces} = await getData()
 const slides = (s.slides || []).filter((x) => x?.asset)
 const interval = Math.max(2, s.interval || 5) * 1000
@@ -26,7 +27,7 @@ const btn = s.overlayButton?.label && s.overlayButton?.url ? s.overlayButton : n
     <div class="overlay" aria-hidden="true"></div>
     <div class="hero">
       <h1>{logo?.asset ? <img src={img(logo, 600)} alt={s.name || 'Shoho Studio'} /> : <span>{s.name || 'Shoho Studio'}</span>}<span class="sr-only"> — coworking space in Niketon, Dhaka</span></h1>
-      {btn && <a class="btn btn-light" href={btn.url}>{btn.label}</a>}
+      {btn && <a class="btn btn-light" href={safeUrl(btn.url)}>{btn.label}</a>}
     </div>
     {slides.length > 1 && (
       <>
